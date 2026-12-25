@@ -1,0 +1,14 @@
+Acquire-By-Hash: yes
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Fri, 25 Dec 2026 22:50:49 +0000
+Description: Codekun desktop app, agent and CLI
+Label: Codekun
+Origin: Codekun
+Suite: stable
+SHA256:
+ 91137f2b7ddb74e9cc83b6396790bc33a9ce873d47b2f6d023272605a8d6e7a2             2061 main/binary-amd64/Packages
+ d1bc7b794ecc233120064a5082966a32ef0ef19f5f0e37fa4937e40f13fd38d8              605 main/binary-amd64/Packages.gz
+ 27758dd91266295cf696a59543a184ba11228ea79a3de99b910295c682599f38             2061 main/binary-arm64/Packages
+ 1060522f2d5e477f5ededc91cfb31657d5d325350537493449eb414ab2f86fa5              597 main/binary-arm64/Packages.gz

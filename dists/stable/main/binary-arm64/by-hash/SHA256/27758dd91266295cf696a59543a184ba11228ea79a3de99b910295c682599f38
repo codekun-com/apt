@@ -1,0 +1,54 @@
+Package: codekun
+Architecture: arm64
+Version: 0.28.2
+Priority: optional
+Section: devel
+Maintainer: Codekun <support@codekun.com>
+Installed-Size: 40172
+Depends: libc6 (>= 2.34), libgtk-3-0t64 | libgtk-3-0, libwebkit2gtk-4.1-0, polkitd | policykit-1
+Recommends: gnome-keyring
+Filename: pool/main/c/codekun/codekun_0.28.2_arm64.deb
+Size: 10572748
+SHA256: 3ee57ac89c23a7eb90baa5ae64d780a1cd2957b2bfa28988e902a46089b63085
+Homepage: https://codekun.com
+Description: local interface and agent of Codekun
+ The Codekun desktop app, its agent and the codekun command line tool.
+ The agent runs your projects on this computer, and the app confirms with
+ your password what it does on your behalf.
+
+Package: codekun
+Architecture: arm64
+Version: 0.28.3
+Priority: optional
+Section: devel
+Maintainer: Codekun <support@codekun.com>
+Installed-Size: 40172
+Depends: libc6 (>= 2.34), libgtk-3-0t64 | libgtk-3-0, libwebkit2gtk-4.1-0, polkitd | policykit-1
+Recommends: gnome-keyring
+Filename: pool/main/c/codekun/codekun_0.28.3_arm64.deb
+Size: 10579568
+SHA256: 2189d838f5166c0877d51ee0439132203e7f0e4e8402e9b5d06a55f46d318aa3
+Homepage: https://codekun.com
+Description: local interface and agent of Codekun
+ The Codekun desktop app, its agent and the codekun command line tool.
+ The agent runs your projects on this computer, and the app confirms with
+ your password what it does on your behalf.
+
+Package: codekun
+Architecture: arm64
+Version: 0.28.4
+Priority: optional
+Section: devel
+Maintainer: Codekun <support@codekun.com>
+Installed-Size: 40172
+Depends: libc6 (>= 2.34), libgtk-3-0t64 | libgtk-3-0, libwebkit2gtk-4.1-0, polkitd | policykit-1
+Recommends: gnome-keyring
+Filename: pool/main/c/codekun/codekun_0.28.4_arm64.deb
+Size: 10577284
+SHA256: 47031f1d5a071f146024ea4cafce33602d55a5c4309054cb4d1fab08388034e4
+Homepage: https://codekun.com
+Description: local interface and agent of Codekun
+ The Codekun desktop app, its agent and the codekun command line tool.
+ The agent runs your projects on this computer, and the app confirms with
+ your password what it does on your behalf.
+
