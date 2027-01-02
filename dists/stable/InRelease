@@ -1,0 +1,24 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Acquire-By-Hash: yes
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Sat, 02 Jan 2027 20:35:49 +0000
+Description: Codekun desktop app, agent and CLI
+Label: Codekun
+Origin: Codekun
+Suite: stable
+SHA256:
+ 14b2a0d774c70c31b7828bd0734dbcc319571a4dc98ff627f83909e190fd3d1a             2061 main/binary-amd64/Packages
+ f0e24fe63d83cf5375ef487cbcb895dc234bc7b41fc3674107af27913a6d55a9              601 main/binary-amd64/Packages.gz
+ 90b41659f0d2985611c59147798a3f1fe3f61f07960f6fdad6b5520972463ea1             2061 main/binary-arm64/Packages
+ f1fb100aad38036c3d5559caec10ef9e2f09354c683f84014f21162d03c21a80              606 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRezbUQQQd7EM0rv8Zwv0z9kz1O3AUCazlgCgAKCRBwv0z9kz1O
+3FkRAP9ZbW4w+4hwiTUKqiIf2NwpcgX8bsr3T+zYcHM1+nsp1QD9EunDThoCJcch
+TlhYFdMvFu/9u5vak4el1lndw8LhxwQ=
+=9LnO
+-----END PGP SIGNATURE-----
